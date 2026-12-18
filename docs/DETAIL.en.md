@@ -2,6 +2,20 @@
 
 **Multi-Role Kanban** is a DeepSeek Harness (DSH) plugin that lets you ask multiple customizable AI roles in parallel and compare their streaming, structured replies side by side.
 
+## Preview
+
+**Parallel Multi-Perspective Results** — Independent Markdown replies with structured summaries, per-card retry, zoom modal, and multi-turn memory:
+
+![Parallel Multi-Perspective Results](images/team3.jpg)
+
+**Compact Idle Board** — Clean header cards before asking, with drag-to-reorder and quick role toggles:
+
+![Compact Idle Board](images/team1.jpg)
+
+**Concurrent Streaming** — Ask all enabled roles at once and switch seamlessly between Grid and Swimlane layouts:
+
+![Concurrent Streaming](images/team2.jpg)
+
 ## Key Capabilities
 
 - **Parallel Streaming Responses**: Ask all enabled roles at once with live SSE streaming, Markdown rendering, one-click copy, per-card retry, and full-screen zoom view.

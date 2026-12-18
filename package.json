@@ -1,6 +1,6 @@
 {
   "name": "@vector4wang/dsh-multirole-kanban",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Multi-Role Kanban plugin for DeepSeek Harness: ask multiple customizable AI roles in parallel with streaming Markdown replies, per-role multi-turn context, adaptive grid/swimlane layouts, and pinned sessions.",
   "type": "module",
   "main": "./index.js",

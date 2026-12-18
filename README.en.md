@@ -4,6 +4,26 @@ English | [中文](./README.md)
 
 A parallel multi-role AI analysis board plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai). Enter a task or question once and receive streaming, structured perspectives from multiple customizable AI roles side by side.
 
+## Screenshots
+
+### Parallel Multi-Perspective Results
+
+Each role renders its own structured Markdown analysis and one-line summary, with per-card retry, full-screen zoom, toggle switches, and multi-turn follow-ups:
+
+![Parallel Multi-Perspective Results](docs/images/team3.jpg)
+
+### Compact Idle Board
+
+Before asking a question, roles stay in compact header cards—drag to reorder or toggle any role on/off in one click:
+
+![Compact Idle Board](docs/images/team1.jpg)
+
+### Concurrent Thinking & Streaming
+
+Submit once to trigger all enabled roles in parallel with live SSE streaming and instant switching between Grid and Swimlane views:
+
+![Concurrent Thinking & Streaming](docs/images/team2.jpg)
+
 ## Features
 
 - **Parallel Streaming Replies**: Broadcast a prompt to all enabled roles simultaneously, with real-time SSE streaming, automatic Markdown rendering, one-click copy, per-card retry, and full-screen zoom modal.

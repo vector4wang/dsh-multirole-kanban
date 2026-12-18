@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Added UI preview screenshots (`docs/images/team1.jpg`, `team2.jpg`, `team3.jpg`) to `README.md`, `README.en.md`, and DSH Plugin Market detail pages (`docs/DETAIL.md`, `docs/DETAIL.en.md`).
+
 ## 1.0.0
 
 - Initial public release of `@vector4wang/dsh-multirole-kanban`.
