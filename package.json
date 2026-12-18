@@ -1,0 +1,91 @@
+{
+  "name": "@vector4wang/dsh-multirole-kanban",
+  "version": "1.0.0",
+  "description": "Multi-Role Kanban plugin for DeepSeek Harness: ask multiple customizable AI roles in parallel with streaming Markdown replies, per-role multi-turn context, adaptive grid/swimlane layouts, and pinned sessions.",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "kanban",
+    "multi-role",
+    "parallel-chat",
+    "ai-agent"
+  ],
+  "author": {
+    "name": "vector4wang",
+    "url": "https://github.com/vector4wang"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/vector4wang/dsh-multirole-kanban#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vector4wang/dsh-multirole-kanban.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vector4wang/dsh-multirole-kanban/issues"
+  },
+  "engines": {
+    "dsh": ">=0.1.0",
+    "node": ">=22.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-client-ui-conversation": "*",
+    "@deepseek-ai/dsh-client-ui-primitives": "*",
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-client-ui-conversation": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-primitives": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js",
+    "prepublishOnly": "npm run check"
+  }
+}

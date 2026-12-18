@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="9" y="10" width="21" height="20" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M9 14.5C9 12.0147 11.0147 10 13.5 10H25.5C27.9853 10 30 12.0147 30 14.5V15H9V14.5Z" fill="#3964FE"/>
+  <rect x="13" y="19" width="10" height="2.4" rx="1.2" fill="#94A3B8"/>
+  <rect x="13" y="24" width="13" height="2.4" rx="1.2" fill="#CBD5E1"/>
+
+  <rect x="34" y="10" width="21" height="20" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M34 14.5C34 12.0147 36.0147 10 38.5 10H50.5C52.9853 10 55 12.0147 55 14.5V15H34V14.5Z" fill="#0D9488"/>
+  <rect x="38" y="19" width="11" height="2.4" rx="1.2" fill="#94A3B8"/>
+  <rect x="38" y="24" width="8" height="2.4" rx="1.2" fill="#CBD5E1"/>
+
+  <rect x="9" y="34" width="21" height="20" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M9 38.5C9 36.0147 11.0147 34 13.5 34H25.5C27.9853 34 30 36.0147 30 38.5V39H9V38.5Z" fill="#D97706"/>
+  <rect x="13" y="43" width="12" height="2.4" rx="1.2" fill="#94A3B8"/>
+  <rect x="13" y="48" width="9" height="2.4" rx="1.2" fill="#CBD5E1"/>
+
+  <rect x="34" y="34" width="21" height="20" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M34 38.5C34 36.0147 36.0147 34 38.5 34H50.5C52.9853 34 55 36.0147 55 38.5V39H34V38.5Z" fill="#7C3AED"/>
+  <rect x="38" y="43" width="9" height="2.4" rx="1.2" fill="#94A3B8"/>
+  <rect x="38" y="48" width="13" height="2.4" rx="1.2" fill="#CBD5E1"/>
+</svg>
