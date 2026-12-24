@@ -1,35 +1,43 @@
-# Multi-Role Kanban
+# Multi-Role Kanban (v1.1.0)
 
-**Multi-Role Kanban** is a DeepSeek Harness (DSH) plugin that lets you ask multiple customizable AI roles in parallel and compare their streaming, structured replies side by side.
+**Multi-Role Kanban** is a dual-mode (**Round-Robin Parallel Board** & **@Mention Group Chat**) multi-role AI collaboration plugin for DeepSeek Harness (DSH). Bind any available DSH model per role to compare parallel perspectives side by side or run sequential, context-aware group discussions.
 
 ## Preview
 
-**Parallel Multi-Perspective Results** — Independent Markdown replies with structured summaries, per-card retry, zoom modal, and multi-turn memory:
+**Group Chat Mode — `@Mention` Serial Replies & Per-Role Models**  
+Shared timeline with a right-hand Members drawer, `@` autocomplete popover, serial multi-mention queue, speaker-attributed context, collapsible reasoning, and token/duration stats:
 
-![Parallel Multi-Perspective Results](images/team3.jpg)
+![Group Chat Mode](images/group-chat.jpg)
 
-**Compact Idle Board** — Clean header cards before asking, with drag-to-reorder and quick role toggles:
+**Round-Robin Mode — Parallel Multi-Perspective Board**  
+Independent multi-turn context per role with live SSE streaming, per-card DSH model pickers, and adaptive Grid / Swimlane layouts:
 
-![Compact Idle Board](images/team1.jpg)
+![Round-Robin Mode](images/round-robin.jpg)
 
-**Concurrent Streaming** — Ask all enabled roles at once and switch seamlessly between Grid and Swimlane layouts:
+**Redesigned Settings — Overview, Role Cards & Model Overrides**  
+Overview stats strip, Host persistence indicator, runtime language switcher, live search, drag-to-reorder, and JSON import/export:
 
-![Concurrent Streaming](images/team2.jpg)
+![Settings View](images/settings.jpg)
+
+**Preset Role Packs — Ready-to-Use Team Templates**  
+Includes *Task Breakdown*, *Requirement Review*, *Design Debate PK*, and *Incident Triage* with one-click Append or Replace:
+
+![Preset Role Packs](images/presets.jpg)
 
 ## Key Capabilities
 
-- **Parallel Streaming Responses**: Ask all enabled roles at once with live SSE streaming, Markdown rendering, one-click copy, per-card retry, and full-screen zoom view.
-- **Per-Role Multi-Turn Memory**: Each role preserves its own multi-turn conversation history within a session.
-- **Built-in & Custom Roles**: Comes with 5 ready-to-use roles (Product Manager, Architect, QA Engineer, Tech Director, Engineering Manager). Customize names, system prompts, and card order in **Settings → Multi-Role Kanban**.
-- **Adaptive Grid & Swimlane Views**:
-  - Switch between balanced **Grid** and full-height **Swimlane** layouts anytime;
-  - Disabled roles collapse neatly into a compact top chip bar so active cards make full use of the canvas without empty voids.
-- **Independent Model Selection**: Pick a dedicated chat model for the board from your DSH model catalog without altering your global default model.
-- **Session Organization**: Rename sessions inline, pin important tasks to the top, and toggle the history sidebar freely.
+- **Dual Collaboration Modes**:
+  - **Round-Robin Mode**: Parallel streaming cards with independent per-role memory, Grid / Swimlane views, and a compact tray for disabled roles.
+  - **Group Chat Mode**: Shared conversation timeline with a right-hand Members panel, `@` mention autocomplete, serial multi-mention reply queue, and one-click **Speak / Round all**.
+- **Per-Role DSH Model Selection**: Live discovery from DSH's available model catalog; assign dedicated models per role directly from card headers, the group members drawer, settings cards, or the role editor.
+- **Stop Controls, Reasoning & Stats**: Per-card, queue, and global Stop buttons; collapsible Thinking/Reasoning panels with live character counts; duration and token usage metrics; smart auto-scroll.
+- **Moderator Synthesis & Markdown Export**: One-click synthesis into *Key Conclusion / Consensus / Divergences & Risks / Recommended Actions* and full `.md` export.
+- **Preset Packs & Host-Side Persistence**: 4 built-in role packs, JSON import/export, 6-second Undo toast, and atomic Host JSON persistence (no browser 5MB cap).
+- **Runtime i18n (`zh` / `en`)**: Automatically follows DSH locale with a manual switcher in Settings.
 
 ## Getting Started
 
 1. Enable the plugin and open **Multi-Role Kanban** from the DSH left sidebar.
-2. Customize roles and system prompts under **Settings → Multi-Role Kanban**.
-3. Toggle roles on/off or drag cards to reorder them directly on the board.
-4. Type a question in the bottom composer and press `Enter` to trigger all enabled roles in parallel.
+2. Start a **`⊞ Round-Robin`** or **`@ Group Chat`** session from the history sidebar.
+3. Customize roles, load preset packs, or assign per-role DSH models in **Settings → Multi-Role Kanban** (or inline on any card/member).
+4. Click **Synthesize** for a moderator summary or **Export MD** to save the discussion.

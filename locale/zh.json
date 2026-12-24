@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "多角色看板",
-    "description": "面向 DeepSeek Harness 的多角色并行分析看板：自定义多角色与引导词、流式 Markdown 输出、独立多轮上下文、自适应网格/泳道布局与会话置顶管理。",
+    "description": "面向 DeepSeek Harness 的轮流回答 & 群聊双模式多角色 AI 协作面板：支持 @ 点名串行接话、角色专属 DSH 模型自选、思考过程与用量统计、主持人综合总结、预设角色包与 Host 端持久化。",
     "detail": "docs/DETAIL.md"
   }
 }

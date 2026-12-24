@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Multi-Role Kanban",
-    "description": "Parallel multi-role AI analysis board for DeepSeek Harness with custom prompts, streaming Markdown replies, per-role multi-turn context, adaptive grid/swimlane layouts, and pinned sessions.",
+    "description": "Dual-mode (Round-Robin & @Mention Group Chat) multi-role AI collaboration plugin for DeepSeek Harness with per-role DSH model selection, reasoning & token stats, moderator synthesis, preset packs, and Host persistence.",
     "detail": "docs/DETAIL.en.md"
   }
 }
